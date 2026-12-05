@@ -830,7 +830,7 @@ TheAbsoluteMin
 
 ---
 
-# Log 18: 12.1.2026 - 12.2.2026 - Coding!
+# Log 18: 12.1.2026 - 12.2.2026 - Revising Firmware
 Coding hours tracked on Hackatime.
 
 Alright, it has been quite a while and I really wanted to finish this project, so I continued to work on the firmware. As I looked at the top where the pin definitions, and I realized that I did not list all of them. Thus, I decided to do that quickly.
@@ -868,10 +868,21 @@ Then, I wrote the function to handle text. This was a little more complex since 
 
 <img width="1026" height="250" alt="image" src="https://github.com/user-attachments/assets/329a1e39-39fd-470e-8f33-30722ec73a3d" />
 
-The main loop revolves around user interaction with the button.
+The main loop revolves around user interaction with the SW4 button. A single tap turns the OLED screen on. Two taps clear the text buffer on the OLED. Three taps turn the OLED screen off.
 
 <img width="1032" height="772" alt="image" src="https://github.com/user-attachments/assets/4ae8f89d-044f-4dd3-838f-7118d1af35e0" />
 
+Now I just needed to track the IMU data.
+
+<img width="1023" height="527" alt="image" src="https://github.com/user-attachments/assets/7d9d3be1-abfb-4ada-8e19-a43341ba1828" />
+
+These are then saved and sent to the classifyStroke function. This is where uPen recognizes each letter written.
+
+<img width="1452" height="252" alt="image" src="https://github.com/user-attachments/assets/186dafc6-15d6-4936-8a90-a2a3d11e8b5a" />
+
+The classifyStroke follows the classic $1 Unistroke Recognizer algorithm. It basically resizes all the data points to a standard size and compares them dot by dot against preset templates of every single letter in the alphabet. Finally, it picks the closest match with the highest confidence level.
+
+<img width="1443" height="297" alt="image" src="https://github.com/user-attachments/assets/300064a6-e622-447e-8b7a-e585e89356c7" />
 
 **Total time spent: 2.4 hours**
 
