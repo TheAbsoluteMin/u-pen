@@ -887,3 +887,227 @@ The classifyStroke follows the classic $1 Unistroke Recognizer algorithm. It bas
 **Total time spent: 2.4 hours**
 
 ---
+
+# Log 19: 12.3.2026 - CAD Case Revisions
+Timelapse <a href="https://lapse.hackclub.com/timelapse/QZul3QiQtlE9">link</a>.
+
+Since I did not have a 3D printer and my local library's 3D printer is usually booked full, I asked my friend to print it for me. After many days of waiting, I finally received it! Except that there were some clear errors that I needed to fix.
+
+[Picture]
+
+I tried to fit a pen ink refill inside the pen's cone nose, but it did not fit. I needed to make that bigger. Plus, the inside of the case had shrunk, so I needed to make that bigger so that the PCB could fit later.
+
+[Picture]
+
+Thus, I began to update the CAD case on Onshape! 
+
+<img width="1810" height="1041" alt="image" src="https://github.com/user-attachments/assets/2db58923-4a00-4f27-a396-e98fd6818b72" />
+
+I began by making the diameter for the hole in the cone nose a bit bigger so that there was just enough friction to keep the pen ink refill in place.
+
+<img width="1811" height="1050" alt="image" src="https://github.com/user-attachments/assets/038dfb0e-102d-40d8-9226-bdf3138c4712" />
+
+I noticed that there were actually 2 different diameters on a pen ink refill. There was a larger plastic casing that held the actual ink and then the smaller metallic tip on the top. Thus, I removed a slightly larger cylinder inside the cone nose so that the entire ink refill could fit while just the metallic tip sticks out.
+
+<img width="1802" height="1047" alt="image" src="https://github.com/user-attachments/assets/035b4414-7a80-41e0-bef7-0bd157df8613" />
+<img width="1810" height="1040" alt="image" src="https://github.com/user-attachments/assets/9cfd5217-92f3-4b5a-9442-91aa91d1658d" />
+
+I then worked on the pen casing. The inside edges needed to be a bit wider, so I removed a little on the inside by 0.25 mm.
+
+<img width="1808" height="1045" alt="image" src="https://github.com/user-attachments/assets/7119691b-07fd-449a-800d-222ced32f35d" />
+
+However, this unintentionally left gaps for the snap-on flaps that held together the top and bottom casing.
+
+<img width="1811" height="1038" alt="image" src="https://github.com/user-attachments/assets/0fbab78a-2fe7-4b80-896b-bdbba7331f35" />
+
+To fix this, I decided to extrude remove the top case as well so that the two cases could match each other. I would change the snap-on flaps accordingly.
+
+<img width="1810" height="1038" alt="image" src="https://github.com/user-attachments/assets/a1b5da20-3831-41ba-a0db-cd52bf83d33c" />
+
+Yet, I worried that the walls would be too thin and break easily (it's only 0.75 mm thick now)! To avoid this, I decided to keep the 1 mm thick walls on the top case while extruding the flaps' sides outward by 0.25 mm so that they would cancel out the removed 0.25 mm on both sides. Now, the top case can snuggly snap onto the bottom case.
+
+<img width="1810" height="1052" alt="image" src="https://github.com/user-attachments/assets/d3ee5437-b050-4915-9ed3-782f23c47090" />
+
+Of course, doing so meant that I had to also update the nose cone's connection to the top case.
+
+<img width="1801" height="1040" alt="image" src="https://github.com/user-attachments/assets/6e33814e-1711-481d-99fd-969bbea1eaf7" />
+
+I have to admit that the extra extruded flaps left an ugly mark on the nose cone's connection.
+
+<img width="1810" height="1050" alt="image" src="https://github.com/user-attachments/assets/b3858372-3c15-4f45-8066-264c7a094691" />
+
+So, I removed the extra extrusion on the connection part only so that I could keep the original connection.
+
+<img width="1808" height="1051" alt="image" src="https://github.com/user-attachments/assets/09eca50f-ebc0-474e-957d-d3f1b8812c9c" />
+<img width="1810" height="1045" alt="image" src="https://github.com/user-attachments/assets/0195d009-5daf-4fa4-baaf-2634a38a8ea8" />
+
+Tomorrow, I will reprint the case at my school since brand-new Bambu Lab P2S 3D printers just arrived!
+
+**Total time spent: 0.8 hours**
+
+---
+
+# Log 20: 12.4.2026 - CAD Case Revision 2
+Timelapse <a href="https://lapse.hackclub.com/timelapse/RcBaKrb8lw71">link</a>.
+
+Okay, I reprinted it, and the hole in the pen's nose cone was still too small for the pen ink refill! Moreover, I noticed that the nose cone actually printed a little lopsided! I checked the sketch in Onshape, and sure enough, the original circle that I had used to extrude the hole and create the cone was off centered! I had to redraw it.
+
+<img width="1823" height="1047" alt="image" src="https://github.com/user-attachments/assets/bfb87dde-9d69-4750-8aad-78c52666972e" />
+
+Unfortunately, doing so created more problems as old features had been deleted and replaced.
+
+<img width="1816" height="1038" alt="image" src="https://github.com/user-attachments/assets/d3b36dd0-0d2e-44e7-a591-9617fc7e713d" />
+<img width="1815" height="1031" alt="image" src="https://github.com/user-attachments/assets/cbf4aaf7-8563-4412-860a-2f33429a2f9b" />
+
+After some time trying to recreate every step I took to make the cone nose, I realized that it was not really working well. 
+
+<img width="1820" height="1047" alt="image" src="https://github.com/user-attachments/assets/c207ded6-1f63-42af-92fc-1132e74ed1ac" />
+
+That's why I decided to redo it completely.
+
+<img width="1813" height="1043" alt="image" src="https://github.com/user-attachments/assets/bd165e80-71ff-4194-8e45-ef72d7ad0b91" />
+<img width="1810" height="1041" alt="image" src="https://github.com/user-attachments/assets/bfa9c418-7389-44f4-b562-a0a8ee4a0b72" />
+
+I used whatever remained of the old cone to model the updated one.
+
+<img width="1815" height="1038" alt="image" src="https://github.com/user-attachments/assets/2a94a653-5766-4c7a-a7cc-c730c8fe53d0" />
+
+Again, I kept the cone connection small so that it would easily fit onto the pen casing.
+
+<img width="1823" height="1047" alt="image" src="https://github.com/user-attachments/assets/f66480ac-06bd-4ce8-b6e5-99e5bf7de1dd" />
+<img width="1815" height="1037" alt="image" src="https://github.com/user-attachments/assets/d9a5dbb0-369f-45d2-8b39-58b504efaeec" />
+
+Shockingly, I returned to the wall edges! You would not believe what happened when I tried to snap together the top and bottom cases! The snap-on flaps broke off!!! I think the main problem was that the filament I was using was a lot more brittle than my friend's. To fix this immediately, I decided to make the walls thicker, specifically by extruding the outside of the case by 0.25 mm.
+
+<img width="1822" height="1050" alt="image" src="https://github.com/user-attachments/assets/0db9e49b-9618-414b-8e48-fa03b6daea20" />
+<img width="1817" height="1036" alt="image" src="https://github.com/user-attachments/assets/d19c262d-d899-4c46-8959-4e5599f40903" />
+
+I did the same thing for the top case.
+
+<img width="1818" height="1035" alt="image" src="https://github.com/user-attachments/assets/a22c0ba6-c40c-4845-a4d6-8e6286ef659b" />
+
+I moved onto the switch since the "OFF" letters printed on it would not print cleanly (even though it looked fine on Onshape). I changed it to a simple circle instead.
+
+<img width="1815" height="1040" alt="image" src="https://github.com/user-attachments/assets/794ee712-40f0-4b4b-ad4d-4ad5ccb1f399" />
+<img width="1813" height="1042" alt="image" src="https://github.com/user-attachments/assets/664bce92-63d6-4280-8fc9-0e77a60f5f8c" />
+
+Finally, I updated the assembly since some part connections went missing.
+
+<img width="1820" height="1040" alt="image" src="https://github.com/user-attachments/assets/5457ca3d-481e-47a0-aafc-bb745bd8883b" />
+
+Now, the case is ready to print (again)!
+
+<img width="1820" height="1045" alt="image" src="https://github.com/user-attachments/assets/4131e774-6f42-41ee-9e0e-9ad768e46884" />
+
+**Total time spent: 1.8 hours**
+
+---
+
+# Log 21: 12.5.2026 - 12.8.2026 - Firmware Revisions 2
+Coding hours tracked on Hackatime.
+
+After doing some research, I realized that I needed a custom bootloader because I did not use standard pin definitions! That meant I had to fork the Adafruit bootloader (adafruit/Adafruit_nRF52_Bootloader) and adjust the configuration files for my project.
+
+<img width="1892" height="228" alt="image" src="https://github.com/user-attachments/assets/a613f087-ddc9-4e4e-856a-288c111f3c84" />
+
+Specifically, I needed to create my own board.h file that defined the hardware pins for my board. I took some inspiration from the example boards to create mine.
+
+First, I set LEDS_NUMBER to 0 because I did not want any LEDs to turn on just because the board was on. I only had one LED on my board, and it was for showing whether or not the battery was charging.
+
+<img width="1442" height="65" alt="image" src="https://github.com/user-attachments/assets/523f3ad8-bd87-4eb6-8ebb-2f3ff78b0749" />
+
+I then defined the boot button (SW4) on pin 0.30. This would allow me to code via USB by pressing the button down while plugging in the USB-C cable. I set BUTTON_DFU_OTA to pin 0.04 (which was unconnected on my board) because I did not need Bluetooth bootloader feature.
+
+<img width="1442" height="77" alt="image" src="https://github.com/user-attachments/assets/866e6d3a-5191-473c-bc8d-9248c1c50a45" />
+
+I then defined the RX and TX pins since my MCU chip did not break out USB data pins.
+
+<img width="1443" height="123" alt="image" src="https://github.com/user-attachments/assets/670c40cc-551e-428f-9603-097a32883b34" />
+
+Then, I went to GitHub Actions to build my bootloader.
+
+<img width="1402" height="507" alt="image" src="https://github.com/user-attachments/assets/c7271628-243c-4e1c-be5c-0f97231d0785" />
+
+I then retrieved my bootloader folder.
+
+<img width="1412" height="66" alt="image" src="https://github.com/user-attachments/assets/0aeb7274-3e53-475b-b295-2561becea7e6" />
+
+Now, I moved onto the main firmware. I was doing some more research on handwriting recognition with an IMU, and I realized that the $1 Unistroke Recognizer algorithm was limited and would be difficult to use. I would have to somehow repeatedly recreate the conditions I wrote each character for it to recognize accurately. Thus, I decided to use TinyML. Specifically, a Multi-Layer Perceptron (MLP), which learns how to compare handwritten strokes by analyzing the geometric features of each character of the alphabet. Initially, I tried to use a public dataset of handwriting data gathered from 60 writers.
+
+<img width="1852" height="1023" alt="image" src="https://github.com/user-attachments/assets/e20a2598-a5ba-4d59-bf20-b1b0cfc50a4a" />
+
+I used Google Colab to train it.
+
+<img width="403" height="267" alt="image" src="https://github.com/user-attachments/assets/67c1a479-f4f0-4c8e-a43e-89f2c4fe330c" />
+
+Yet, when I tried to stitch together the data to make sure that TinyML could see each character clearly, I got some funny results.
+
+<img width="1240" height="677" alt="image" src="https://github.com/user-attachments/assets/6d1d78ca-5855-4241-989f-81aeeecbfb20" />
+
+I took a break from the firmware for a day since I had school. Fortunately, I had some free time during school, and I did some more light research whenever I had time. I discovered that 1D Convolutional Neural Networks (1D-CNN) were even better for IMU handwriting since it could differentiate between strokes regardless of how fast I wrote each character (which is a big improvement since I could write one character faster than another!)
+
+<img width="1847" height="1016" alt="image" src="https://github.com/user-attachments/assets/322abef9-a2ac-447c-a2a3-c90fc912bbc2" />
+
+I trained the 1D-CNN on Google Colab with PyTorch, and it gave me a lot of weights (the learned knowledge and memories of the TinyML used to recognize handwritten characters)!
+
+<img width="1327" height="191" alt="image" src="https://github.com/user-attachments/assets/e15d8d69-4ece-4f16-a1f3-9a3be64e5d1f" />
+<img width="1330" height="195" alt="image" src="https://github.com/user-attachments/assets/7738cb81-e860-436f-afdd-6a1e2b07e3a7" />
+
+I saved the TinyML inside char_data.h in my firmware folder.
+
+In that file, every character is formatted into 32 even points so the writing speed does not matter.
+
+<img width="1325" height="25" alt="image" src="https://github.com/user-attachments/assets/babc9777-4ce9-41ec-b14a-c48c6f13aaf8" />
+<img width="1337" height="647" alt="image" src="https://github.com/user-attachments/assets/bd2847de-6292-4d3a-8515-cbe6fee6f83f" />
+
+It then has to rescale every character into a 100 x 100 box so that it does not matter whether or not you wrote a little too big or a little too small.
+
+<img width="1311" height="602" alt="image" src="https://github.com/user-attachments/assets/cba1bb62-b6e2-41e8-9ccb-6c3421c0abf6" />
+
+It then analyzes the features of the stroke like the angles and positions relative to each other.
+
+<img width="1308" height="431" alt="image" src="https://github.com/user-attachments/assets/610d0ff6-7a04-4ec0-ae39-22f03a865e57" />
+
+Finally, the TinyML goes through a 2 stage filtering process. It checks the basic shapes of the character and eliminates the possible characters that do not share the features. After that stage, it compares loops and more detailed features to narrow down to a single character that is most like the one drawn.
+
+<img width="1300" height="880" alt="image" src="https://github.com/user-attachments/assets/363d9eac-0f8e-47d4-bfad-92b442282ebf" />
+
+I was thinking about how even when people type, they could make mistakes in spelling. That gave me another idea! If the TinyML was not perfect, then I could implement an autocorrect feature that could compare words with those in a dictionary to guess what you tried to actually write! Thus, I created the dictionary.h file, and included as many common words as possible.
+
+<img width="1197" height="682" alt="image" src="https://github.com/user-attachments/assets/047fcf34-822e-42ac-87a8-c51b7165fca6" />
+
+Then, I had to include a function to check for the probability of a word you wrote.
+
+<img width="1310" height="497" alt="image" src="https://github.com/user-attachments/assets/d67b72ca-6a7c-4dde-a292-378d02c1b475" />
+
+Now, in the main loop, I kept the core OLED functions, but I added Bluetooth HID functionality!  This is my favorite feature as now I can seamlessly transfer what I wrote to my computer with just a press of a button!
+
+<img width="1340" height="528" alt="image" src="https://github.com/user-attachments/assets/31112d25-4a17-4b64-bcd6-4dd8d8c3825e" />
+
+In order to better filter out baseline noise when writing, I implemented a calibration step that would run at the start of the firmware.
+
+<img width="1328" height="598" alt="image" src="https://github.com/user-attachments/assets/22ddcf53-02dc-4313-8bbe-4857d7b0a2c9" />
+
+In order to get the most out of my IMU, I included a Mahony complementary filter, which combines the IMU's gyroscope and accelerometer to track the pen's exact 3D orientation. This method is supposedly better than double integrating the accelaration to get X and Y points because when the user moves the pen around, the X and Y axis actually moves around, meaning that the X and Y points alone would become inaccurate! 
+
+<img width="1331" height="867" alt="image" src="https://github.com/user-attachments/assets/4d3e937b-5457-4652-a348-543755d98efc" />
+
+I had originally wanted to use the pen's button to control menu features, but I think that it would mess with the handwriting recognition since I designed it to track a character whenever you press, hold, and release. That meant I needed to control the pen (like turning off the OLED screen to save power when not in use) without having to press the button. That's when I came up with a timer system.
+
+After 15 seconds, that would trigger an optional send over Bluetooth function.
+
+<img width="1332" height="97" alt="image" src="https://github.com/user-attachments/assets/5b19565b-387f-4175-8750-00c56582a229" />
+
+After 30 seconds, the OLED screen would turn off.
+
+<img width="1343" height="102" alt="image" src="https://github.com/user-attachments/assets/8d71966a-1237-4a7a-b289-93832f2a11ea" />
+
+After I included that, I realized that for a handwriting pen, I would want to include spaces!!! To solve this, I simply added a 3 second idle timer that would automatically add a space. To make things even more simple, I tagged the autocorrect feature with that!
+
+<img width="1333" height="315" alt="image" src="https://github.com/user-attachments/assets/35df476d-2348-4ed1-92e3-8be76d945de1" />
+
+I can't wait to test this firmware out!!!
+
+**Total time spent: 3 hours**
+
+---
