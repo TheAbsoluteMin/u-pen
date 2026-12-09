@@ -75,11 +75,11 @@ Bottom Layer
 ## CAD Case
 3D model [link](https://cad.onshape.com/documents/3034b127fe9271adab18443b/w/723b7faf19a316a6d53fa867/e/b16e1a12b2835dfae5f24d19?renderMode=0&uiState=6aef887ea209f9e2942180de).
 
-Before, uPen v1's case was 18mm wide (that's a really big pen!), and it was designed with Autodesk Fusion.
+Before, uPen v1's case was 18mm wide (that's a really big pen!). It was designed with Autodesk Fusion.
 
 <img width="1142" height="259" alt="image" src="https://github.com/user-attachments/assets/e50ebf92-b821-4ab3-bfe5-22d76af1e56c" />
 
-Now, uPen v2's case is a sleek 12.5mm wide, and it was designed with Onshape.
+Now, uPen v2's case is a sleek 13mm wide. It was designed with Onshape.
 
 <img width="1392" height="357" alt="image" src="https://github.com/user-attachments/assets/43f4ecf7-6ef1-4617-9f6c-40c8bfe2d37b" />
 <img width="1397" height="336" alt="image" src="https://github.com/user-attachments/assets/0659d884-2ecf-46cc-adc2-94e26de88d81" />
