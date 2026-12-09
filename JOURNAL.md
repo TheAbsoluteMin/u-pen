@@ -1111,3 +1111,80 @@ I can't wait to test this firmware out!!!
 **Total time spent: 3 hours**
 
 ---
+
+# Log 22: 12.9.2026 - Blender Renders
+Timelapse <a href="https://lapse.hackclub.com/timelapse/m27rSEFStG8s">link</a>.
+
+Today, I decided to create some renders for my project on Blender. I first downloaded all the CAD files for the case and PCB.
+
+<img width="1811" height="1047" alt="image" src="https://github.com/user-attachments/assets/e2b07a45-8459-42ac-9518-952379fa7c7d" />
+
+I then imported the PCB. For some reason, the lighting was way too bright.
+
+<img width="1808" height="1043" alt="image" src="https://github.com/user-attachments/assets/e4c0ded3-42e0-4f6a-aa5d-f5288c84e88e" />
+
+No matter what I did, the lighting was not right! I tried moving the light around, adjusting the brightness, changing the size of the light area!
+
+<img width="1793" height="1032" alt="image" src="https://github.com/user-attachments/assets/50a60e33-a8c4-475a-816c-a84a2ce85a3b" />
+
+And just when I thought I was ready to create the render, the camera size was too small!!!
+
+<img width="1803" height="1038" alt="image" src="https://github.com/user-attachments/assets/ce6307ce-5f47-43f1-a102-e1d6f97d1baf" />
+
+When I zoomed out to fit the entire PCB, the plane cut off!
+
+<img width="1800" height="1041" alt="image" src="https://github.com/user-attachments/assets/5f346634-1cef-4e42-97d1-cde11628c41c" />
+
+I tried to fix this by changing the resolution of the camera, especially since the Y resolution was a bit too big (a lot of empty space).
+
+<img width="408" height="446" alt="image" src="https://github.com/user-attachments/assets/d728e1c7-20fb-488f-93ac-f93e5455fee7" />
+
+Eventually, I settled with 1920x600 resolution.
+
+<img width="1792" height="1025" alt="image" src="https://github.com/user-attachments/assets/137d5cae-cfca-43fa-b1e7-671c98008938" />
+
+After I got the render for the PCB, I began to import the CAD case parts. It was especially annoying since they did not import together, so I had to manually align them together with the PCB.
+
+<img width="1800" height="1035" alt="image" src="https://github.com/user-attachments/assets/64fdfabb-3d09-4c7e-86b8-1f56567b8e8d" />
+<img width="1798" height="1042" alt="image" src="https://github.com/user-attachments/assets/f8660793-9775-4e9e-a065-a5d1bd1601f5" />
+
+I wanted to get like a nice frosted texture, so you could somewhat see the PCB inside, but the graphics were a little glitchy. Apparently, I was using cycles, so I changed it to EEVEE, which made the rendering smoother.
+
+<img width="1805" height="1036" alt="image" src="https://github.com/user-attachments/assets/3b913a7f-fbf1-41a7-b05b-6dc06cbdca6e" />
+
+After playing with the settings, like setting transmission weight to 1 and lowering the roughness to 0.3, I got a blurry pen.
+
+<img width="1793" height="1046" alt="image" src="https://github.com/user-attachments/assets/6cd79af8-85bf-471d-9385-ec50128e9a47" />
+
+I was unsatisfied with the see-through effect, so I decided to change the color to blue.
+
+<img width="1800" height="1043" alt="image" src="https://github.com/user-attachments/assets/687ec11d-7ad2-4ce3-a395-53bc88b00be8" />
+
+I kept running into the same problem with the small camera view! 
+
+<img width="1812" height="1042" alt="image" src="https://github.com/user-attachments/assets/deff3e14-90be-4517-8cff-0fa50bb247fe" />
+
+I changed the end view and rotated the camera view and the pen itself so that it fit inside the camera frame.
+
+<img width="1795" height="1033" alt="image" src="https://github.com/user-attachments/assets/55a4c0e4-7b97-4025-b8d6-ed45f7df6dd3" />
+
+Finally, I got a nice render! My last render is the exploded view. I simply moved the parts along the Z axis to separate them.
+
+<img width="1793" height="1026" alt="image" src="https://github.com/user-attachments/assets/83237404-314c-43a2-9238-0ee6eff78990" />
+
+Here are my renders:
+
+<img width="3200" height="1080" alt="uPenV2_Full_Render" src="https://github.com/user-attachments/assets/a718da8e-5370-483d-b178-92a6e329c6a6" />
+<img width="1920" height="1080" alt="uPenV2_Exploded_Render" src="https://github.com/user-attachments/assets/93d4d01e-06ca-4add-89c9-1e914f23d696" />
+<img width="1920" height="600" alt="uPenV2_PCB_Render" src="https://github.com/user-attachments/assets/ce276841-c368-4110-ab72-a1f3da9e39ee" />
+
+Here are some extra renders I took that I'm not sure I will use:
+
+<img width="1920" height="600" alt="uPenV2_Full_Bottom_Render" src="https://github.com/user-attachments/assets/c23902d3-93b8-4310-a493-5654e49ce865" />
+<img width="1920" height="600" alt="uPenV2_PCB_Render2" src="https://github.com/user-attachments/assets/5545eb4c-752e-4420-bee0-2e4fceb25ec1" />
+
+That's all for now!
+
+**Total time spent: 2.6 hours**
+
+---
