@@ -1,27 +1,33 @@
 # uPen v2
 A Bluetooth smart pen that transforms handwritten notes into digital text.
 
-<img width="1405" height="271" alt="image" src="https://github.com/user-attachments/assets/328ab8d2-5a6b-4a92-91ec-5f541d0c9851" />
-<img width="1395" height="257" alt="image" src="https://github.com/user-attachments/assets/66df5f05-50e0-4efb-add2-150b69574e7d" />
-<img width="2160" height="211" alt="image" src="https://github.com/user-attachments/assets/05571df4-4f03-4b7f-a87a-0081de979e32" />
-<img width="2160" height="191" alt="image" src="https://github.com/user-attachments/assets/900ee21c-0544-4633-91f0-2372945b4017" />
+-Renders here-
 
 ## Introduction
 uPen v2 (the latest version) is a complete redesign of v1. Not only were the PCB and CAD updated but the pen's purpose also changed.
 
 With a sensor PCB and a pen ink refill in a slim case, uPen aims to bridge the gap between handwritten notes and digital notes. Especially when taking notes at school (or anywhere) by hand, it can be tedious to back up those notes online or turn them into online study aids (like Quizlet!). By seamlessly capturing, digitizing, and store handwriting strokes that can be synced online via Bluetooth, uPen v2 avoids cameras and keyboards without requiring any more effort when you write.
 
-## Features
-1. NRF52840 MCU
-2. 8 megabyte SPI NOR Flash memory IC
-3. Bluetooth data syncing
-4. CP2102N USB-C coding
-5. OLED display
-6. USB-C and QVAR sensing USBLC6-2SC6 ESD protection
-7. LSM6DSV16XTR IMU
-8. Power timing and regulation between 5V USB-C and 3.7V LiPo battery
-9. Built-in charging
-10. Character recognition
+## Hardware features
+1. nRF52840 MCU
+2. LSM6DSV16X IMU
+3. 8 megabytes SPI NOR external flash memory
+4. OLED display
+5. MOSFET gated safe power timing
+6. Power IC regulation between 5V USB-C and 3.7V LiPo battery
+7. Onboard battery charging
+8. CP2102N USB to UART for USB-C coding
+9. USBLC6-2SC6 ESD protection
+
+## Software features
+1. Real-time 6 degrees of freedom sensor fusion with the Mahony quaternion filter
+2. Onboard TinyML (1D-CNN) character recognition
+3. Autocorrect feature with onboard dictionary
+4. Automatic space inserts after words
+5. Backspace for characters on pen shake
+6. Hands-free timer for core features (3s, 15s, 30s)
+7. Wireless text syncing via Bluetooth HID
+8. Software indicators (Bluetooth pairing, battery state, writing state)
 
 ## Schematics
 <img width="1153" height="811" alt="image" src="https://github.com/user-attachments/assets/2d6580a7-921b-4876-872e-f577db466077" />
@@ -31,17 +37,31 @@ With a sensor PCB and a pen ink refill in a slim case, uPen aims to bridge the g
 ## PCB
 uPen v2 was designed with EasyEDA Pro.
 
+2D View
+
 <img width="1413" height="122" alt="image" src="https://github.com/user-attachments/assets/88bce8e9-db94-43c6-9272-3156bf29716b" />
 <img width="1442" height="127" alt="image" src="https://github.com/user-attachments/assets/6fda33bf-086c-4819-9180-c4cd6accdf61" />
 
+3D View
+
+<img width="2160" height="211" alt="image" src="https://github.com/user-attachments/assets/05571df4-4f03-4b7f-a87a-0081de979e32" />
+<img width="2160" height="191" alt="image" src="https://github.com/user-attachments/assets/900ee21c-0544-4633-91f0-2372945b4017" />
+
 ### PCB Layers
 Top Layer
+
 <img width="2160" height="230" alt="image" src="https://github.com/user-attachments/assets/8169fce2-0bdc-4865-b8d5-c29dd3fbc6fe" />
+
 Inner Layer 1
+
 <img width="2160" height="230" alt="image" src="https://github.com/user-attachments/assets/3f539a1b-bb43-4e49-90d3-18268c0a36e9" />
+
 Inner Layer 2
+
 <img width="2160" height="230" alt="image" src="https://github.com/user-attachments/assets/b3055de7-44da-4fb1-835d-f6d5e80f45fd" />
+
 Bottom Layer
+
 <img width="2160" height="230" alt="image" src="https://github.com/user-attachments/assets/76ef1a02-b493-46b6-aa62-67ce828dc3c2" />
 
 ### PCB Assembly
@@ -59,16 +79,31 @@ Before, uPen v1's case was 18mm wide (that's a really big pen!), and it was desi
 
 Now, uPen v2's case is a sleek 12.5mm wide, and it was designed with Onshape.
 
-<img width="1417" height="335" alt="image" src="https://github.com/user-attachments/assets/c96bd7e7-12af-4d37-a40e-faa346134e2a" />
+<img width="1392" height="357" alt="image" src="https://github.com/user-attachments/assets/43f4ecf7-6ef1-4617-9f6c-40c8bfe2d37b" />
+<img width="1397" height="336" alt="image" src="https://github.com/user-attachments/assets/0659d884-2ecf-46cc-adc2-94e26de88d81" />
 
-<details>
-<summary>
-  <h3>Pictures</h3>
-</summary>
-<img width="1207" height="515" alt="image" src="https://github.com/user-attachments/assets/f1efde63-07a4-457e-8edd-2d1d88103514" />
-<img width="1082" height="365" alt="image" src="https://github.com/user-attachments/assets/93155ada-eaa4-4a03-b0a8-46d65cab790e" />
-<img width="1358" height="555" alt="image" src="https://github.com/user-attachments/assets/0dd2fa03-133d-4b3a-9e29-cfb734099052" />
-</details>
+### Case Parts
+Top Case
+
+<img width="1217" height="657" alt="image" src="https://github.com/user-attachments/assets/86859d54-37aa-4494-a714-0166d158b39d" />
+<img width="1233" height="643" alt="image" src="https://github.com/user-attachments/assets/158957b5-a16f-46db-8fbc-e9c007259aa8" />
+
+Bottom Case
+
+<img width="1218" height="615" alt="image" src="https://github.com/user-attachments/assets/b8d719d3-0b1f-4ce3-90c1-bee3a28b2767" />
+<img width="1201" height="527" alt="image" src="https://github.com/user-attachments/assets/5d24da32-74a0-4631-8ef3-9914ab66e467" />
+
+Button
+
+<img width="853" height="581" alt="image" src="https://github.com/user-attachments/assets/4e851585-0b20-428f-9b1d-f8a20b0daad7" />
+
+Switch
+
+<img width="1090" height="601" alt="image" src="https://github.com/user-attachments/assets/24c088e9-4d13-4efe-bc2f-d206670ec664" />
+
+Nose
+
+<img width="987" height="603" alt="image" src="https://github.com/user-attachments/assets/ee38017b-4058-471b-8ab8-b9f96903b768" />
 
 ### CAD Case Assembly
 1. Attach the Button and Switch extensions on the PCB.
@@ -77,42 +112,83 @@ Now, uPen v2's case is a sleek 12.5mm wide, and it was designed with Onshape.
 
 ## How To Use
 1. Ensure uPen's battery is full by charging it with a USB-C cable.
-2. Begin writing with uPen v2 as if it's a normal pen.
+2. While pressing down on the indented part of the button, begin writing with uPen v2 as if it's a normal pen.
 3. You can view your notes on the screen or sync them online via Bluetooth.
 
 ## Firmware Logic: How It Works
-1. uPen automatically detects when you start writing.
+1. As you hold the button, the LSM6DSV16X IMU tracks each character stroke written while
 
-<img width="1297" height="125" alt="image" src="https://github.com/user-attachments/assets/96611df2-33a6-43b1-bb70-74f2ffebe961" />
+    <img width="1203" height="310" alt="image" src="https://github.com/user-attachments/assets/b018fbe0-e122-4941-aebf-c95c0f9cfe2e" />
+    
+    1. removing IMU drift offsets.
+    
+        <img width="1403" height="70" alt="image" src="https://github.com/user-attachments/assets/f9c7c37b-a48f-4e53-9c93-8c8a2d567e4e" />
+   
+    2. tracking 3D orientation with a Mahony quaternion filter.
+       
+        <img width="1408" height="310" alt="image" src="https://github.com/user-attachments/assets/71765b4c-9c3d-4b5b-b5de-83cdb2545cb5" />
 
-2. The LSM6DSV16XTR IMU captures handwriting strokes for each character that you write.
+    3. flattening the stroke onto a 2D plane.
+   
+        <img width="1407" height="190" alt="image" src="https://github.com/user-attachments/assets/393de100-7646-488f-b14d-0c9c3ee99344" />
 
-<img width="1312" height="152" alt="image" src="https://github.com/user-attachments/assets/18fb0bfd-8861-4efe-bc51-9656f7b4aa9e" />
+2. When you release the button after each character, uPen cleans the data by
+  
+    1. trimming the noise from the beginning and end of the button press.
+    
+        <img width="1406" height="50" alt="image" src="https://github.com/user-attachments/assets/f579fa83-601f-4a94-857d-5b0cbd28b39f" />
+  
+    2. formatting the stroke into 32 evenly spaced points.
+      
+        <img width="912" height="22" alt="image" src="https://github.com/user-attachments/assets/ed0b0537-85da-42af-adf3-106f3789afc7" />
+        <img width="922" height="641" alt="image" src="https://github.com/user-attachments/assets/db3c1ad8-5266-4130-9661-883020e8cb36" />
 
-3. Each character is separated in the firmware by sensing differences in electrostatic measurements of the QVAR function of the IMU.
+    3. rescaling and centering the stroke inside a 100 x 100 box.
+    
+        <img width="921" height="691" alt="image" src="https://github.com/user-attachments/assets/60b43bbc-29da-4c1f-923d-f8f92740a7e9" />
 
-<img width="1307" height="328" alt="image" src="https://github.com/user-attachments/assets/7a0c7a0b-c364-4585-b1e0-bab20166de1e" />
-<img width="1337" height="240" alt="image" src="https://github.com/user-attachments/assets/2714bce4-4bae-4cca-9c23-d52a6e50be8e" />
+3. uPen extracts the important stroke features and runs a 2-layer 1D Convolutional Neural Network (1D-CNN) to predict the character.
+   
+    <img width="906" height="195" alt="image" src="https://github.com/user-attachments/assets/9c34cbb1-a680-4870-859a-a8e6a8dfd0ff" />
+  
+    1. The first layer eliminates characters that do not share the basic shapes and features of the stroke.
+     
+        <img width="915" height="431" alt="image" src="https://github.com/user-attachments/assets/5279d916-7f89-4447-a085-a8171b0114cd" />
+   
+    2. The second layer compares specific details like loops to narrow down to the most likely character.
+      
+        <img width="920" height="427" alt="image" src="https://github.com/user-attachments/assets/89ceb68a-68de-4e63-a258-ee91fca58ced" />
 
-4. Characters are translated into text.
+4. After each word written, a 3 second pause automatically
+ 
+    1. autocorrects words using an onboard dictionary if needed.
+       
+        <img width="912" height="188" alt="image" src="https://github.com/user-attachments/assets/e73cb3a7-7a09-41bb-b78a-c6bb60cae4ba" />
+  
+    2. adds a space after the word.
+     
+        <img width="917" height="73" alt="image" src="https://github.com/user-attachments/assets/c87bf326-74d4-4c9a-8b1f-2e6c70b446f4" />
 
-<img width="1347" height="147" alt="image" src="https://github.com/user-attachments/assets/ecf4d736-170e-4ad0-b21a-d36079dfdd1b" />
-<img width="1332" height="222" alt="image" src="https://github.com/user-attachments/assets/9465c0b8-7fcf-43cc-904e-1dfa398bc67c" />
+5. If needed, shaking uPen deletes the last character recorded.
+   
+    <img width="1202" height="285" alt="image" src="https://github.com/user-attachments/assets/33c990ce-30f3-4ec0-99ec-d6a5db1c9165" />
 
-5. Notes are stored into the flash memory chip for long term memory.
+6. After 15 seconds of inactivity, the OLED screen prompts you to send your recorded text over Bluetooth.
+ 
+    <img width="1203" height="93" alt="image" src="https://github.com/user-attachments/assets/99148b22-e2c3-4328-a241-bd5e7e0cdde6" /> 
+    <img width="1201" height="71" alt="image" src="https://github.com/user-attachments/assets/0b40ca72-d98b-4d95-9c2c-8cf8ff028f79" />
 
-<img width="1295" height="560" alt="image" src="https://github.com/user-attachments/assets/934b4cac-5086-415f-8f66-180c2c540fdc" />
-
-6. Notes can be transfered via Bluetooth.
-
-<img width="1333" height="450" alt="image" src="https://github.com/user-attachments/assets/02de3e22-d732-4db7-a72b-8fd6ecc25ad4" />
+7. After 30 seconds of inactivity, the OLED screen automatically sleeps. It is woken up with a single button press.
+ 
+    <img width="1200" height="68" alt="image" src="https://github.com/user-attachments/assets/b0dcb7f7-c964-46fc-889e-3771c977503e" />
+    <img width="1197" height="162" alt="image" src="https://github.com/user-attachments/assets/c3f7c253-8a0b-4203-9f39-b50c1ffb3c3f" />
 
 ### Firmware Setup
-1. Flash Nordic's software and bootloader via an SWD programmer onto the NRF52840 MCU. Instructions are found [here](https://www.nordicsemi.com/Products/nRF52840/GetStarted).
-2. Upload uPen's main code [here](https://github.com/TheAbsoluteMin/u-pen/blob/main/v2_LATEST/v2_Firmware/src/main.cpp) via USB-C.
+1. Download and install nRF Connect for Desktop [here](https://www.nordicsemi.com/Products/Development-tools/nrf-connect-for-desktop/download).
+2. Include the bootloader, found [here](https://github.com/TheAbsoluteMin/u-pen/tree/main/v2_LATEST/v2_Bootloader), and flash it on uPen via the SWD flashing pins marked on the PCB.
+3. Upload uPen's main code, found [here](https://github.com/TheAbsoluteMin/u-pen/tree/main/v2_LATEST/v2_Firmware), via USB-C.
 
 ## PCB Components BOM
-
 
 | Part Name | Mfr. | Description | LCSC# | Min Order Qty. | Order Qty. | Unit Price (USD) | Ext.Price (USD) | Product Link |
 | :--- | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
