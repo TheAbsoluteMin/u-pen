@@ -1,7 +1,9 @@
 # uPen v2
 A Bluetooth smart pen that transforms handwritten notes into digital text.
 
--Renders here-
+<img width="3200" height="1080" alt="uPenV2_Full_Render" src="https://github.com/user-attachments/assets/87052605-ce5e-492a-a465-2d1af6d0471d" />
+<img width="1920" height="1080" alt="uPenV2_Exploded_Render" src="https://github.com/user-attachments/assets/90383efc-8ad8-4bee-9b70-b27a140898c4" />
+<img width="1920" height="600" alt="uPenV2_PCB_Render" src="https://github.com/user-attachments/assets/a0e2d577-69d5-4555-9665-d4a4fa07a939" />
 
 ## Introduction
 uPen v2 (the latest version) is a complete redesign of v1. Not only were the PCB and CAD updated but the pen's purpose also changed.
