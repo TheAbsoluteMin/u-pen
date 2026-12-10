@@ -893,11 +893,11 @@ Timelapse <a href="https://lapse.hackclub.com/timelapse/QZul3QiQtlE9">link</a>.
 
 Since I did not have a 3D printer and my local library's 3D printer is usually booked full, I asked my friend to print it for me. After many days of waiting, I finally received it! Except that there were some clear errors that I needed to fix.
 
-[Picture]
+<img width="1058" height="793" alt="image" src="https://github.com/user-attachments/assets/1b666528-ff59-4e41-ba95-e26acc2423e3" />
 
 I tried to fit a pen ink refill inside the pen's cone nose, but it did not fit. I needed to make that bigger. Plus, the inside of the case had shrunk, so I needed to make that bigger so that the PCB could fit later.
 
-[Picture]
+<img width="1058" height="793" alt="image" src="https://github.com/user-attachments/assets/b0564f1f-41ce-4a16-a153-d451bde8b13c" />
 
 Thus, I began to update the CAD case on Onshape! 
 
