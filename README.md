@@ -269,5 +269,9 @@ Nose
 
 ## Credits
 Thank you so much for generously funding and supporting the creation of uPen v2:
+- My Parents
 - Hack Club
-- EasyEDA
+- EasyEDA Spark
+- EasyEDA@Bob
+- OSHWLab
+- Bishop Shanahan High School
