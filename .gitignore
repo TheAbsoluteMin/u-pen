@@ -1,10 +1,15 @@
+desktop.ini
+Thumbs.db
+.DS_Store
+*-backups/
 *.kicad_prl
+*.lck
 *-bak
 *.bck
 *.kicad_pcb-bak
 *.kicad_sch-bak
+fp-info-cache
 *.gbr
 *.drl
 *.gbrjob
 !*.zip
-fp-info-cache
