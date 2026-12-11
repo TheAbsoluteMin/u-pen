@@ -10,6 +10,18 @@ uPen v2 (the latest version) is a complete redesign of v1. Not only were the PCB
 
 With a sensor PCB and a pen ink refill in a slim case, uPen aims to bridge the gap between handwritten notes and digital notes. Especially when taking notes at school (or anywhere) by hand, it can be tedious to back up those notes online or turn them into online study aids (like Quizlet!). By seamlessly capturing, digitizing, and store handwriting strokes that can be synced online via Bluetooth, uPen v2 avoids cameras and keyboards without requiring any more effort when you write.
 
+## Build status
+
+This project has been fully built, and its functionality has been verified!
+
+View the working demonstration [here](https://www.youtube.com/watch?v=02LyvMrEQ8I).
+
+### Build pictures
+
+<img width="4608" height="2592" alt="image" src="https://github.com/user-attachments/assets/d1e45f20-7760-478c-9962-bfe7e3ac805d" />
+<img width="4608" height="2592" alt="image" src="https://github.com/user-attachments/assets/fe40b22f-fd18-4f32-a0f0-2032b4167dd9" />
+<img width="4608" height="2592" alt="image" src="https://github.com/user-attachments/assets/4e867478-34ff-4c0e-87e8-a5c0a57b5c39" />
+
 ## Hardware features
 1. nRF52840 MCU
 2. LSM6DSV16X IMU
